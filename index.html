@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#263a2d">
+  <meta name="description" content="Urodzinowa niespodzianka dla Kamili">
+  <title>Dla Kamili ♡</title>
+  <link rel="icon" href="assets/prezent.webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="cover screen" id="cover" aria-labelledby="cover-title">
+      <div class="paper">
+        <div class="paper-frame" aria-hidden="true"></div>
+        <div class="corner corner-tl" aria-hidden="true">❦</div>
+        <div class="corner corner-tr" aria-hidden="true">❦</div>
+        <div class="corner corner-bl" aria-hidden="true">❦</div>
+        <div class="corner corner-br" aria-hidden="true">❦</div>
+
+        <div class="cat-scenery" aria-hidden="true">
+          <img class="sticker cat-coffee" src="assets/kot-1.webp" alt="">
+          <img class="sticker cat-envelope" src="assets/kot-2.webp" alt="">
+          <img class="sticker cat-scarf" src="assets/kot-3.webp" alt="">
+          <img class="sticker cat-cupcake" src="assets/kot-4.webp" alt="">
+          <span class="star star-left">✧</span><span class="star star-right">✦</span>
+        </div>
+
+        <div class="cover-content">
+          <p class="eyebrow"><span aria-hidden="true">✦</span> Urodzinowa niespodzianka <span aria-hidden="true">✦</span></p>
+          <h1 id="cover-title">Dla <em>Kamili</em></h1>
+
+          <button type="button" class="gift-button" id="open-gift" aria-haspopup="dialog">
+            <span class="gift-stage">
+              <span class="gift-spark gift-spark-one" aria-hidden="true">✦</span>
+              <span class="gift-spark gift-spark-two" aria-hidden="true">✧</span>
+              <span class="gift-spark gift-spark-three" aria-hidden="true">✦</span>
+              <img src="assets/prezent.webp" alt="" width="830" height="625" fetchpriority="high">
+            </span>
+            <span class="pill">kliknij mnie <span aria-hidden="true">♡</span></span>
+          </button>
+        </div>
+
+        <p class="signature">Od Igi <span aria-hidden="true">♡</span></p>
+      </div>
+    </section>
+
+    <dialog id="question" aria-labelledby="question-title">
+      <form method="dialog" class="question-card">
+        <img src="assets/kot-2.webp" alt="" width="96" height="96">
+        <h2 id="question-title">Czy jesteś Kamilą?</h2>
+        <div class="answer-buttons">
+          <button class="pill button-yes" type="submit" value="tak" autofocus>Tak <span aria-hidden="true">♡</span></button>
+          <button class="pill button-no" type="submit" value="nie">Nie</button>
+        </div>
+      </form>
+    </dialog>
+
+    <section class="screen rejected" id="rejected" hidden>
+      <h1 tabindex="-1">to wypad.</h1>
+    </section>
+
+    <section class="screen celebration" id="celebration" aria-labelledby="birthday-title" hidden>
+      <div id="confetti" class="confetti" aria-hidden="true"></div>
+      <header class="birthday-heading">
+        <img class="birthday-cat birthday-cat-left sticker" src="assets/kot-4.webp" alt="">
+        <img class="birthday-cat birthday-cat-right sticker" src="assets/kot-7.webp" alt="">
+        <p class="eyebrow"><span aria-hidden="true">✦</span> Twoje urodziny, Kamila! <span aria-hidden="true">✦</span></p>
+        <h1 id="birthday-title" tabindex="-1">WSZYSTKIEGO <span>NAJLEPSZEGO</span></h1>
+        <p class="birthday-wish">Samych pięknych chwil, dużo śmiechu i zawsze ciepłej kawy!</p>
+      </header>
+
+      <section class="collage" aria-label="Kolaż urodzinowy">
+        <div class="film-row"><div class="film-track" id="film-top"></div></div>
+        <div class="film-row film-row-reverse"><div class="film-track" id="film-bottom"></div></div>
+      </section>
+
+      <footer class="birthday-footer">
+        <img src="assets/kot-5.webp" alt="" class="footer-cat sticker" loading="lazy">
+        <button type="button" id="motion-toggle" class="motion-button">Zatrzymaj kolaż</button>
+        <p class="signature">Ściskam, Iga <span aria-hidden="true">♡</span></p>
+        <img src="assets/kot-8.webp" alt="" class="footer-cat sticker" loading="lazy">
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
